@@ -12,6 +12,8 @@ Open `index.html` in a browser. No build step or package installation is require
 
 ## Publish
 
-The GitHub Actions workflow at `.github/workflows/pages.yml` publishes the site to GitHub Pages when changes are pushed to `main`.
+For first-time setup, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. The workflow at `.github/workflows/pages.yml` then publishes the site whenever changes are pushed to `main`.
+
+The website URL will be <https://lizzie-cyberpunk.github.io/Mphele-Trading-/>.
 
 All quotation prices are illustrative only; actual pricing is confirmed in a formal written quotation.
