@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MPHELE TRADING PROCUREMENT COMPANY — South African procurement, construction materials, fabrication, PPE, electrical, plumbing and office supplies, based in Nigel, Gauteng.">
+  <meta name="theme-color" content="#1f2d26">
+  <title>MPHELE TRADING PROCUREMENT COMPANY | Trusted Procurement &amp; Supply</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      --linen: #f6f1e7;
+      --cream: #fcf9f3;
+      --paper: #fff;
+      --forest: #1f2d26;
+      --forest-soft: #2a3c33;
+      --sage: #5b7c6a;
+      --sage-light: #b8cdbd;
+      --clay: #c26a4a;
+      --clay-light: #e7b29c;
+      --ink: #252a24;
+      --muted: #626b62;
+      --line: #e5ded1;
+      --radius: 18px;
+      --display: "Fraunces", Georgia, serif;
+      --body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+    body { margin: 0; background: var(--linen); color: var(--ink); font: 16px/1.65 var(--body); }
+    a { color: inherit; }
+    button, input, textarea { font: inherit; }
+    :focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; }
+    .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+    .skip-link { position: absolute; top: -60px; left: 12px; z-index: 20; padding: 8px 14px; background: var(--cream); color: var(--forest); }
+    .skip-link:focus { top: 12px; }
+    .site-header { position: sticky; top: 0; z-index: 10; background: rgb(31 45 38 / 96%); color: var(--cream); border-bottom: 1px solid rgb(255 255 255 / 12%); backdrop-filter: blur(12px); }
+    .header-inner { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: var(--cream); text-decoration: none; }
+    .brand-mark { width: 38px; height: 42px; display: grid; place-items: center; border: 2px solid var(--sage-light); border-radius: 12px 12px 15px 15px; color: var(--clay-light); font: 700 16px var(--display); }
+    .brand-name { display: block; font: 600 15px/1.2 var(--display); letter-spacing: .025em; }
+    .brand-sub { display: block; color: #c2cbc3; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .nav { display: flex; align-items: center; gap: 26px; }
+    .nav a { color: #d3dbd4; font-size: 13px; text-decoration: none; }
+    .nav a:hover { color: var(--clay-light); }
+    .menu-button { display: none; border: 1px solid rgb(255 255 255 / 28%); border-radius: 999px; padding: 8px 13px; color: white; background: transparent; cursor: pointer; }
+    .hero { position: relative; overflow: hidden; padding: 76px 0 64px; background: var(--forest); color: var(--cream); }
+    .hero::before { position: absolute; inset: 0; content: ""; pointer-events: none; background: radial-gradient(520px 360px at 85% 15%, rgb(91 124 106 / 35%), transparent 72%), radial-gradient(420px 300px at 8% 90%, rgb(194 106 74 / 17%), transparent 70%); }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.25fr .75fr; align-items: start; gap: 48px; }
+    .eyebrow { display: inline-block; margin-bottom: 16px; padding: 6px 13px; border: 1px solid rgb(231 178 156 / 40%); border-radius: 999px; background: rgb(194 106 74 / 18%); color: var(--clay-light); font-size: 12px; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.15; }
+    h1 { max-width: 720px; margin: 0 0 18px; font-size: clamp(2.5rem, 5vw, 4.25rem); letter-spacing: -.035em; }
+    .hero-copy { max-width: 600px; margin: 0 0 26px; color: #d7dfd8; font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 11px; margin-bottom: 34px; }
+    .button { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; padding: 9px 17px; border: 1px solid transparent; border-radius: 999px; font-size: 13px; font-weight: 700; text-decoration: none; cursor: pointer; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--clay); color: white; }
+    .button-primary:hover { background: #a35336; }
+    .button-light { border-color: rgb(255 255 255 / 30%); background: rgb(255 255 255 / 5%); color: var(--cream); }
+    .button-light:hover { background: rgb(255 255 255 / 13%); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 16%); }
+    .stat-label { display: block; color: #c2cbc3; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .stat-value { display: block; color: var(--cream); font: 600 17px var(--display); }
+    .credentials { padding: 24px; border: 1px solid rgb(255 255 255 / 14%); border-radius: var(--radius); background: rgb(255 255 255 / 6%); }
+    .credentials h2 { margin: 0 0 16px; color: var(--sage-light); font: 700 11px var(--body); letter-spacing: .1em; text-transform: uppercase; }
+    .credentials dl { margin: 0; }
+    .credentials dl div { padding: 11px 0; border-bottom: 1px solid rgb(255 255 255 / 12%); }
+    .credentials dl div:last-child { padding-bottom: 0; border-bottom: 0; }
+    .credentials dt { color: #c2cbc3; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .credentials dd { overflow-wrap: anywhere; margin: 2px 0 0; color: var(--cream); font-size: 14px; font-weight: 600; }
+    .section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .section-cream { background: var(--cream); }
+    .section-dark { background: var(--forest); color: var(--cream); border-color: rgb(255 255 255 / 10%); }
+    .section-heading { max-width: 680px; margin-bottom: 32px; }
+    .kicker { display: block; margin-bottom: 8px; color: var(--clay); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .section-dark .kicker { color: var(--clay-light); }
+    .section-heading h2 { margin: 0; color: var(--forest); font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.025em; }
+    .section-dark .section-heading h2 { color: var(--cream); }
+    .section-heading p { max-width: 620px; margin: 10px 0 0; color: var(--muted); font-size: 15px; }
+    .section-dark .section-heading p { color: #c2cbc3; }
+    .profile { display: grid; grid-template-columns: 1.1fr .9fr; gap: 44px; }
+    .profile-copy p { margin: 0 0 15px; color: var(--muted); }
+    .registration { display: inline-block; margin-top: 6px; padding: 8px 13px; border-radius: 999px; background: #e8f0ea; color: var(--forest); font-size: 12px; font-weight: 700; }
+    .value-cards { display: grid; gap: 13px; }
+    .value-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+    .value-card h3 { margin: 0 0 7px; color: var(--sage); font: 700 11px var(--body); letter-spacing: .1em; text-transform: uppercase; }
+    .value-card:nth-child(2) h3 { color: var(--clay); }
+    .value-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .reasons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 35px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .reason { padding: 12px; border-radius: 12px; }
+    .reason h3 { margin: 0 0 5px; color: var(--forest); font: 700 13px var(--body); }
+    .reason p { margin: 0; color: var(--muted); font-size: 12px; }
+    .services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
+    .service { display: flex; min-height: 180px; flex-direction: column; justify-content: space-between; padding: 18px; border: 1px solid rgb(255 255 255 / 15%); border-radius: 14px; background: rgb(255 255 255 / 5%); color: var(--cream); text-align: left; cursor: pointer; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+    .service:hover { transform: translateY(-3px); border-color: rgb(255 255 255 / 38%); background: rgb(255 255 255 / 10%); }
+    .service[aria-pressed="true"] { border-color: var(--sage-light); background: rgb(91 124 106 / 27%); box-shadow: inset 0 0 0 1px var(--sage-light); }
+    .service small { color: #c2cbc3; font-size: 10px; letter-spacing: .07em; text-transform: uppercase; }
+    .service strong { display: block; margin: 13px 0 6px; font: 600 17px/1.25 var(--display); }
+    .service p { margin: 0; color: #c2cbc3; font-size: 12px; line-height: 1.5; }
+    .service-state { display: block; margin-top: 13px; padding-top: 9px; border-top: 1px solid rgb(255 255 255 / 12%); color: #c2cbc3; font-size: 10px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    .planner { display: grid; grid-template-columns: 1.35fr .65fr; align-items: start; gap: 28px; }
+    .table-wrap, .summary { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: white; box-shadow: 0 8px 24px rgb(31 45 38 / 5%); }
+    table { width: 100%; border-collapse: collapse; min-width: 500px; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; }
+    th { background: #e8f0ea; color: var(--muted); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .qty { width: 58px; padding: 5px; border: 1px solid #cfc7b6; border-radius: 7px; text-align: center; }
+    .remove { border: 0; background: none; color: #a35336; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .summary { padding: 22px; overflow: visible; }
+    .summary-label { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .total { margin: 4px 0 8px; color: var(--forest); font: 600 34px/1.1 var(--display); }
+    .summary p { margin: 0 0 15px; color: var(--muted); font-size: 12px; }
+    .notice { margin-top: 16px; padding: 11px 12px; border-left: 3px solid var(--clay); border-radius: 0 9px 9px 0; background: #f9ebe4; color: var(--forest); font-size: 11px; }
+    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: start; gap: 38px; }
+    .contact-intro { color: #c2cbc3; font-size: 14px; }
+    .contact-details { margin: 18px 0; padding: 0; list-style: none; }
+    .contact-details li { padding: 11px 0; border-bottom: 1px solid rgb(255 255 255 / 13%); }
+    .contact-details span { display: block; color: #c2cbc3; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .contact-details strong { overflow-wrap: anywhere; font-size: 14px; }
+    .form-card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: white; color: var(--ink); }
+    .form-card h3 { margin: 0 0 6px; font-size: 21px; }
+    .form-card > p { margin: 0 0 17px; color: var(--muted); font-size: 12px; }
+    .field { margin-bottom: 13px; }
+    .field label { display: block; margin-bottom: 4px; color: var(--forest); font-size: 11px; font-weight: 700; }
+    .field input, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #cfc7b6; border-radius: 9px; background: var(--linen); color: var(--ink); }
+    .field input:focus, .field textarea:focus { border-color: var(--sage); outline: 2px solid rgb(91 124 106 / 20%); }
+    .field input[readonly] { color: var(--muted); font-size: 12px; }
+    .form-status { min-height: 1.4em; margin: 12px 0 0; color: var(--forest); font-size: 12px; }
+    .site-footer { padding: 22px 0; background: #17221c; color: #c2cbc3; font-size: 11px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
+    .mobile-nav { display: none; padding: 0 20px 14px; }
+    .mobile-nav a { display: block; padding: 8px 0; color: var(--cream); text-decoration: none; }
+    [hidden] { display: none !important; }
+    @media (max-width: 900px) {
+      .nav { display: none; }
+      .menu-button { display: inline-flex; }
+      .mobile-nav.open { display: block; }
+      .hero-grid, .profile, .planner, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .reasons { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .container { width: min(100% - 32px, 1120px); }
+      .hero { padding: 52px 0 44px; }
+      .section { padding: 52px 0; }
+      .stats { grid-template-columns: 1fr; gap: 10px; }
+      .services, .reasons { grid-template-columns: 1fr; }
+      .service { min-height: 150px; }
+      .form-card { padding: 19px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="MPHELE TRADING home">
+        <span class="brand-mark" aria-hidden="true">MP</span>
+        <span><span class="brand-name">MPHELE TRADING</span><span class="brand-sub">Procurement Company</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#overview">About</a><a href="#services">Services</a><a href="#quotation">Quotation</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#overview">About</a><a href="#services">Services</a><a href="#quotation">Quotation</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">100% South African Owned · Reg. No: K2026841306</span>
+          <h1>MPHELE TRADING PROCUREMENT COMPANY</h1>
+          <p class="hero-copy">A dependable South African procurement partner—helping businesses source quality materials, fabrication, PPE, electrical, plumbing, and office supplies with care and consistency.</p>
+          <div class="actions"><a class="button button-primary" href="#services">Explore our services</a><a class="button button-light" href="#quotation">Plan a quotation</a></div>
+          <div class="stats">
+            <div><span class="stat-label">Service lines</span><span class="stat-value">8 areas</span></div>
+            <div><span class="stat-label">Direct line</span><span class="stat-value">078 430 3343</span></div>
+            <div><span class="stat-label">Based in</span><span class="stat-value">Nigel, Gauteng</span></div>
+          </div>
+        </div>
+        <aside class="credentials" aria-label="Company details">
+          <h2>Company details</h2>
+          <dl>
+            <div><dt>Registration</dt><dd>K2026841306</dd></div>
+            <div><dt>Contact person</dt><dd>Kenneth Marota</dd></div>
+            <div><dt>Cell</dt><dd><a href="tel:+27784303343">078 430 3343</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:Kenneth.marota@gmail.com">Kenneth.marota@gmail.com</a></dd></div>
+            <div><dt>Address</dt><dd>3 Sangster Street, Dunnotar, Nigel 1496</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="overview">
+      <div class="container">
+        <header class="section-heading"><span class="kicker">Who we are</span><h2>Grounded in integrity, built for reliable supply</h2><p>A 100% South African owned company focused on practical, cost-effective procurement and consistent customer care.</p></header>
+        <div class="profile">
+          <div class="profile-copy">
+            <p><strong>MPHELE TRADING PROCUREMENT COMPANY</strong> is a 100% South African owned company specialising in reliable procurement and supply solutions across various industries.</p>
+            <p>We are dedicated to delivering quality products and services that meet our clients' needs with integrity, efficiency, and professionalism. Our commitment is to provide cost-effective solutions while maintaining high standards of service and customer satisfaction.</p>
+            <span class="registration">Reg. No: K2026841306 · Nigel, Gauteng</span>
+          </div>
+          <div class="value-cards">
+            <article class="value-card"><h3>Our vision</h3><p>To be a leading procurement and supply partner in South Africa, recognised for quality, reliability, and value-driven solutions.</p></article>
+            <article class="value-card"><h3>Our mission</h3><p>To provide exceptional procurement, supply, and fabrication services through integrity, quality products, timely delivery, and customer-focused solutions.</p></article>
+          </div>
+        </div>
+        <div class="reasons">
+          <article class="reason"><h3>Quality you can rely on</h3><p>High-quality products sourced from trusted suppliers.</p></article>
+          <article class="reason"><h3>On-time delivery</h3><p>Dependable delivery to keep your operations moving.</p></article>
+          <article class="reason"><h3>Fair pricing</h3><p>Cost-effective solutions shaped around your budget.</p></article>
+          <article class="reason"><h3>Personal service</h3><p>Responsive, professional support from our team.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="services">
+      <div class="container">
+        <header class="section-heading"><span class="kicker">What we supply</span><h2>Our services</h2><p>Select service categories to add them to your enquiry and quotation planner.</p></header>
+        <div class="services" id="services-grid">
+          <button class="service" type="button" data-name="General Procurement" aria-pressed="true"><span><small>01 · Supply</small><strong>General Procurement</strong><p>Commercial and industrial goods sourced from trusted suppliers.</p></span><span class="service-state">Selected</span></button>
+          <button class="service" type="button" data-name="Construction Material Supply" aria-pressed="false"><span><small>02 · Civil</small><strong>Construction Material Supply</strong><p>Civil, structural, and building materials supplied to site specifications.</p></span><span class="service-state">Click to select</span></button>
+          <button class="service" type="button" data-name="Cleaning Supplies" aria-pressed="false"><span><small>03 · Facility</small><strong>Cleaning Supplies</strong><p>Industrial, janitorial, and facility hygiene consumables.</p></span><span class="service-state">Click to select</span></button>
+          <button class="service" type="button" data-name="Office Stationery" aria-pressed="false"><span><small>04 · Office</small><strong>Office Stationery</strong><p>Corporate stationery, paper, filing, and everyday consumables.</p></span><span class="service-state">Click to select</span></button>
+          <button class="service" type="button" data-name="Electrical &amp; Plumbing" aria-pressed="false"><span><small>05 · Technical</small><strong>Electrical &amp; Plumbing</strong><p>Electrical components, piping, valves, and maintenance hardware.</p></span><span class="service-state">Click to select</span></button>
+          <button class="service" type="button" data-name="CNC &amp; Steel Fabrication" aria-pressed="true"><span><small>06 · Fabrication</small><strong>CNC &amp; Steel Fabrication</strong><p>CNC cutting, laser cutting, welding, and custom metal work.</p></span><span class="service-state">Selected</span></button>
+          <button class="service" type="button" data-name="Office Equipment &amp; Filing" aria-pressed="false"><span><small>07 · Equipment</small><strong>Office Equipment &amp; Filing</strong><p>Printers, cartridges, binders, archiving, and workplace equipment.</p></span><span class="service-state">Click to select</span></button>
+          <button class="service" type="button" data-name="Protective Clothing (PPE)" aria-pressed="false"><span><small>08 · Safety</small><strong>Protective Clothing (PPE)</strong><p>Workwear, safety boots, helmets, gloves, and compliance gear.</p></span><span class="service-state">Click to select</span></button>
+        </div>
+        <p id="selection-count" aria-live="polite" style="color:#c2cbc3;font-size:12px;margin:16px 0 0"></p>
+      </div>
+    </section>
+
+    <section class="section" id="quotation">
+      <div class="container">
+        <header class="section-heading"><span class="kicker">Plan your enquiry</span><h2>Quotation planner</h2><p>Adjust quantities for your selected services. The figures below are illustrative planning estimates.</p></header>
+        <div class="planner">
+          <div class="table-wrap">
+            <table aria-label="Selected services quotation planner">
+              <thead><tr><th>Service category</th><th>Illustrative unit</th><th>Qty</th><th>Subtotal</th><th>Action</th></tr></thead>
+              <tbody id="quote-lines"></tbody>
+            </table>
+          </div>
+          <aside class="summary" aria-label="Quotation summary">
+            <div class="summary-label">Illustrative estimate total</div>
+            <div class="total" id="quote-total">R 1,450</div>
+            <p>Final pricing depends on supplier availability, specifications, delivery location, and VAT.</p>
+            <div class="summary-label">Active lines: <span id="active-lines">1</span></div>
+            <div class="actions" style="margin:15px 0 0"><button class="button button-primary" type="button" id="copy-summary">Copy summary</button><a class="button" style="background:#5b7c6a;color:white" href="#contact">Continue to enquiry</a></div>
+            <div class="notice"><strong>Pricing notice:</strong> These are illustrative baseline estimates only. Actual pricing is confirmed in a formal written quotation.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <header class="section-heading"><span class="kicker">Let’s talk</span><h2>Contact &amp; enquiry</h2><p>Prepare your enquiry and open a structured email draft to Kenneth.marota@gmail.com.</p></header>
+        <div class="contact-grid">
+          <div>
+            <p class="contact-intro">Serving businesses and projects across South Africa from our base in Nigel, Gauteng.</p>
+            <ul class="contact-details">
+              <li><span>Registration number</span><strong>K2026841306</strong></li>
+              <li><span>Direct cell</span><strong><a href="tel:+27784303343">078 430 3343</a></strong></li>
+              <li><span>Email</span><strong><a href="mailto:Kenneth.marota@gmail.com">Kenneth.marota@gmail.com</a></strong></li>
+              <li><span>Physical address</span><strong>3 Sangster Street, Dunnotar, Nigel 1496</strong></li>
+            </ul>
+            <a class="button button-primary" href="tel:+27784303343">Call 078 430 3343</a>
+          </div>
+          <form class="form-card" id="enquiry-form">
+            <h3>Prepare your procurement enquiry</h3>
+            <p>Submitting opens a draft in your email application. Review it and press Send when ready.</p>
+            <div class="field"><label for="client-name">Your name / company</label><input id="client-name" name="name" autocomplete="organization" required placeholder="e.g. Sipho Dlamini / Nigel Civil Works"></div>
+            <div class="field"><label for="client-contact">Your phone and email</label><input id="client-contact" name="contact" autocomplete="email" required placeholder="e.g. 082 123 4567 / you@company.co.za"></div>
+            <div class="field"><label for="selected-services">Selected services</label><input id="selected-services" readonly value="General Procurement"></div>
+            <div class="field"><label for="notes">Delivery location and additional notes</label><textarea id="notes" name="notes" rows="3" placeholder="Specifications, delivery site, timeline, or compliance documents needed"></textarea></div>
+            <button class="button button-primary" type="submit">Open email draft</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>MPHELE TRADING PROCUREMENT COMPANY · Reg. No: K2026841306</span><span>Nigel, Gauteng · 078 430 3343 · Kenneth.marota@gmail.com</span></div></footer>
+
+  <script>
+    (() => {
+      "use strict";
+      const catalog = [
+        { name: "General Procurement", unit: 1450 },
+        { name: "Construction Material Supply", unit: 3200 },
+        { name: "Cleaning Supplies", unit: 680 },
+        { name: "Office Stationery", unit: 520 },
+        { name: "Electrical & Plumbing", unit: 2450 },
+        { name: "CNC & Steel Fabrication", unit: 5800 },
+        { name: "Office Equipment & Filing", unit: 890 },
+        { name: "Protective Clothing (PPE)", unit: 1750 }
+      ];
+      const selected = new Map([
+        ["General Procurement", 1],
+        ["CNC & Steel Fabrication", 1]
+      ]);
+      const money = value => "R " + Math.round(value).toLocaleString("en-ZA");
+      const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      })[char]);
+
+      function render() {
+        const lines = catalog.filter(item => selected.has(item.name));
+        const total = lines.reduce((sum, item) => sum + item.unit * selected.get(item.name), 0);
+        document.querySelectorAll(".service").forEach(card => {
+          const isSelected = selected.has(card.dataset.name);
+          card.setAttribute("aria-pressed", String(isSelected));
+          card.querySelector(".service-state").textContent = isSelected ? "Selected" : "Click to select";
+        });
+        document.getElementById("selection-count").textContent =
+          `Selected: ${lines.length} of ${catalog.length} service categories`;
+        document.getElementById("active-lines").textContent = String(lines.length);
+        document.getElementById("quote-total").textContent = money(total);
+        document.getElementById("selected-services").value =
+          lines.length ? lines.map(item => `${item.name} (Qty: ${selected.get(item.name)})`).join("; ") : "No services selected yet";
+        const tbody = document.getElementById("quote-lines");
+        tbody.replaceChildren();
+        if (!lines.length) {
+          const row = document.createElement("tr");
+          row.innerHTML = '<td colspan="5" style="text-align:center;color:#626b62">No services selected. Choose a category above to begin.</td>';
+          tbody.append(row);
+          return;
+        }
+        lines.forEach(item => {
+          const qty = selected.get(item.name);
+          const row = document.createElement("tr");
+          row.innerHTML = `<td><strong>${escapeHtml(item.name)}</strong></td>
+            <td>${money(item.unit)}</td>
+            <td><input class="qty" type="number" min="1" max="999" value="${qty}" aria-label="Quantity for ${escapeHtml(item.name)}"></td>
+            <td><strong>${money(item.unit * qty)}</strong></td>
+            <td><button class="remove" type="button" aria-label="Remove ${escapeHtml(item.name)}">Remove</button></td>`;
+          row.querySelector(".qty").addEventListener("change", event => {
+            const value = Number.parseInt(event.currentTarget.value, 10);
+            selected.set(item.name, Number.isFinite(value) ? Math.min(999, Math.max(1, value)) : 1);
+            render();
+          });
+          row.querySelector(".remove").addEventListener("click", () => {
+            selected.delete(item.name);
+            render();
+          });
+          tbody.append(row);
+        });
+      }
+
+      document.querySelectorAll(".service").forEach(card => {
+        card.addEventListener("click", () => {
+          const name = card.dataset.name;
+          if (selected.has(name)) selected.delete(name);
+          else selected.set(name, 1);
+          render();
+        });
+      });
+
+      function enquiryText(includeClient) {
+        const lines = [
+          "MPHELE TRADING PROCUREMENT COMPANY — PROCUREMENT ENQUIRY",
+          "Reg. No: K2026841306 | Cell: 078 430 3343 | Email: Kenneth.marota@gmail.com",
+          "Address: 3 Sangster Street, Dunnotar, Nigel 1496", ""
+        ];
+        if (includeClient) {
+          lines.push(`Client: ${document.getElementById("client-name").value.trim()}`);
+          lines.push(`Contact details: ${document.getElementById("client-contact").value.trim()}`);
+          lines.push(`Delivery / notes: ${document.getElementById("notes").value.trim() || "None"}`, "");
+        }
+        let total = 0;
+        lines.push("Requested services (illustrative estimates):");
+        catalog.filter(item => selected.has(item.name)).forEach(item => {
+          const quantity = selected.get(item.name);
+          const subtotal = item.unit * quantity;
+          total += subtotal;
+          lines.push(`- ${item.name} | Qty: ${quantity} | Unit: ${money(item.unit)} | Subtotal: ${money(subtotal)}`);
+        });
+        if (selected.size === 0) lines.push("- General procurement enquiry (no specific category selected)");
+        lines.push("", `Illustrative planning total: ${money(total)} (subject to formal written quotation)`);
+        return lines.join("\n");
+      }
+
+      document.getElementById("copy-summary").addEventListener("click", async event => {
+        try {
+          await navigator.clipboard.writeText(enquiryText(false));
+          event.currentTarget.textContent = "Summary copied";
+          window.setTimeout(() => { event.currentTarget.textContent = "Copy summary"; }, 1800);
+        } catch {
+          document.getElementById("form-status").textContent = "Clipboard access was unavailable. Please use the enquiry form to prepare an email.";
+        }
+      });
+
+      document.getElementById("enquiry-form").addEventListener("submit", event => {
+        event.preventDefault();
+        const form = event.currentTarget;
+        if (!form.reportValidity()) return;
+        const name = document.getElementById("client-name").value.trim();
+        const subject = encodeURIComponent(`Procurement Enquiry — ${name}`);
+        const body = encodeURIComponent(enquiryText(true));
+        document.getElementById("form-status").textContent = "Your email draft is ready. Review it in your email app and press Send when ready.";
+        window.location.href = `mailto:Kenneth.marota@gmail.com?subject=${subject}&body=${body}`;
+      });
+
+      const menuButton = document.getElementById("menu-button");
+      const mobileNav = document.getElementById("mobile-nav");
+      menuButton.addEventListener("click", () => {
+        const isOpen = menuButton.getAttribute("aria-expanded") !== "true";
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        mobileNav.hidden = !isOpen;
+        mobileNav.classList.toggle("open", isOpen);
+      });
+      mobileNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+        menuButton.setAttribute("aria-expanded", "false");
+        mobileNav.hidden = true;
+        mobileNav.classList.remove("open");
+      }));
+      render();
+    })();
+  </script>
+</body>
+</html>

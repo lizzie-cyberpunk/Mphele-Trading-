@@ -1,2 +1,17 @@
-# Mphele-Trading-
-Rocument company 
+# MPHELE TRADING PROCUREMENT COMPANY
+
+Public website for MPHELE TRADING PROCUREMENT COMPANY, a South African procurement and supply company based in Nigel, Gauteng.
+
+## Website
+
+The site is a self-contained static page in [`index.html`](index.html). It includes company information, service selection, an illustrative quotation planner, and an enquiry form that opens a draft in the visitor's email application.
+
+## Preview locally
+
+Open `index.html` in a browser. No build step or package installation is required.
+
+## Publish
+
+The GitHub Actions workflow at `.github/workflows/pages.yml` publishes the site to GitHub Pages when changes are pushed to `main`.
+
+All quotation prices are illustrative only; actual pricing is confirmed in a formal written quotation.
