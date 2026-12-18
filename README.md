@@ -12,8 +12,14 @@ Open `index.html` in a browser. No build step or package installation is require
 
 ## Publish
 
-For first-time setup, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. The workflow at `.github/workflows/pages.yml` then publishes the site whenever changes are pushed to `main`.
+The workflow at `.github/workflows/pages.yml` publishes the site whenever changes are pushed to `main`. The custom domain is configured as `mpheletrading.co.za`.
 
-The website URL will be <https://lizzie-cyberpunk.github.io/Mphele-Trading-/>.
+Point the domain's DNS at GitHub Pages:
+
+- Add A records for `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`.
+- Add a CNAME record for `www` to `lizzie-cyberpunk.github.io`.
+- In the repository's **Settings → Pages**, enable **Enforce HTTPS** after DNS verification.
+
+The site includes `robots.txt` and `sitemap.xml` for search crawlers. Submit `https://mpheletrading.co.za/sitemap.xml` in Google Search Console after the domain is live.
 
 All quotation prices are illustrative only; actual pricing is confirmed in a formal written quotation.
