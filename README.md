@@ -1,10 +1,10 @@
 # MPHELE TRADING PROCUREMENT COMPANY
 
-Public website for MPHELE TRADING PROCUREMENT COMPANY, a South African procurement and supply company based in Nigel, Gauteng.
+Public website for MPHELE TRADING PROCUREMENT COMPANY, a South African building, construction, procurement and supply company based in Nigel, Gauteng.
 
 ## Website
 
-The site is a self-contained static page in [`index.html`](index.html). It includes company information, service selection, an illustrative quotation planner, and an enquiry form that opens a draft in the visitor's email application.
+The site is a self-contained static page in [`index.html`](index.html). It features the navy, light-blue, gold and white company identity, a completed school paving project, building and procurement services, an illustrative quotation planner, and an enquiry form that opens a draft in the visitor's email application.
 
 ## Preview locally
 

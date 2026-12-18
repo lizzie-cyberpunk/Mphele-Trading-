@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="MPHELE TRADING PROCUREMENT COMPANY — South African procurement, construction materials, fabrication, PPE, electrical, plumbing and office supplies, based in Nigel, Gauteng.">
-  <meta name="theme-color" content="#1f2d26">
+  <meta name="theme-color" content="#0b1f49">
   <title>MPHELE TRADING PROCUREMENT COMPANY | Trusted Procurement &amp; Supply</title>
   <link rel="icon" href="data:,">
   <style>
     :root {
       color-scheme: light;
-      --linen: #f6f1e7;
-      --cream: #fcf9f3;
+      --linen: #edf5fd;
+      --cream: #ffffff;
       --paper: #fff;
-      --forest: #1f2d26;
-      --forest-soft: #2a3c33;
-      --sage: #5b7c6a;
-      --sage-light: #b8cdbd;
-      --clay: #c26a4a;
-      --clay-light: #e7b29c;
-      --ink: #252a24;
-      --muted: #626b62;
-      --line: #e5ded1;
+      --forest: #0b1f49;
+      --forest-soft: #173665;
+      --sage: #168fc1;
+      --sage-light: #a7def5;
+      --clay: #e6b52e;
+      --clay-light: #ffda59;
+      --ink: #142544;
+      --muted: #53647b;
+      --line: #dce6f1;
       --radius: 18px;
       --display: "Fraunces", Georgia, serif;
       --body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -153,6 +153,78 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
+    body { background: #fff; }
+    :focus-visible { outline-color: #e6b52e; }
+    .site-header { background: rgb(11 31 73 / 97%); border-bottom-color: #e6b52e; }
+    .brand-mark { border-color: #e6b52e; color: #0b1f49; background: #8fd3f2; font-family: var(--body); font-size: 15px; font-weight: 800; }
+    .nav a:hover { color: #ffda59; }
+    .hero { background: #0b1f49; }
+    .hero::before { background: radial-gradient(520px 360px at 85% 15%, rgb(54 153 204 / 24%), transparent 72%), radial-gradient(420px 300px at 8% 90%, rgb(230 181 46 / 12%), transparent 70%); }
+    .eyebrow { border-color: rgb(255 218 89 / 55%); background: rgb(230 181 46 / 12%); color: #ffda59; }
+    .button-primary { background: #e6b52e; color: #0b1f49; }
+    .button-primary:hover { background: #ffda59; }
+    .button-light { border-color: rgb(255 255 255 / 38%); color: #fff; }
+    .credentials { border-color: #e0e8f2; background: #fff; color: #142544; box-shadow: 0 16px 42px rgb(3 14 39 / 20%); }
+    .credentials h2 { color: #173665; }
+    .credentials dl div { border-color: #e5ebf3; }
+    .credentials dt { color: #66748a; }
+    .credentials dd, .credentials dd a { color: #0b1f49; }
+    .section-cream { background: #fff; }
+    .section-dark { background: #0b1f49; }
+    .kicker, .section-dark .kicker { color: #b48706; }
+    .section-dark .kicker { color: #ffda59; }
+    .registration { background: #e6f4fc; color: #0b1f49; }
+    .value-card h3 { color: #168fc1; }
+    .value-card:nth-child(2) h3 { color: #b48706; }
+    .service-group + .service-group { margin-top: 34px; }
+    .service-group-title { margin: 0 0 13px; padding-bottom: 8px; border-bottom: 3px solid #e6b52e; color: #fff; font: 700 16px/1.2 var(--body); letter-spacing: .04em; text-transform: uppercase; }
+    .service { min-height: 154px; border-color: #e2eaf3; background: #f6f9fd; color: #142544; }
+    .service:hover { border-color: #8fd3f2; background: #edf7fd; }
+    .service[aria-pressed="true"] { border-color: #168fc1; background: #eaf5fb; box-shadow: inset 0 0 0 1px #168fc1; }
+    .service small, .service p, .service-state { color: #53647b; }
+    .service[aria-pressed="true"] .service-state { color: #126f99; }
+    .summary, .table-wrap { border-color: #dce6f1; }
+    th { background: #eaf4fc; color: #173665; }
+    .remove { color: #b48706; }
+    .total { color: #0b1f49; }
+    .notice { border-left-color: #e6b52e; background: #fff7da; color: #142544; }
+    .contact-intro, .contact-details span { color: #d5e2f2; }
+    .contact-details li { border-color: rgb(255 255 255 / 18%); }
+    .form-card { border-color: #e0e8f2; box-shadow: 0 16px 42px rgb(3 14 39 / 18%); }
+    .field label { color: #0b1f49; }
+    .field input, .field textarea { background: #f5f9fd; border-color: #cbd9e8; }
+    .field input:focus, .field textarea:focus { border-color: #168fc1; outline-color: rgb(22 143 193 / 20%); }
+    .form-status { color: #15834b; font-weight: 700; }
+    .site-footer { background: #071735; color: #d5e2f2; border-top: 3px solid #e6b52e; }
+    .identity-card { width: min(230px, 100%); margin: 0 auto 20px; padding: 18px 22px 15px; border: 1px solid #e7edf5; border-radius: 20px; background: #fff; color: #0b1f49; text-align: center; box-shadow: 0 14px 36px rgb(0 0 0 / 18%); }
+    .identity-shield { display: block; width: 112px; height: 128px; margin: 0 auto 10px; }
+    .identity-card strong { display: block; font: 800 17px/1.15 var(--body); letter-spacing: .035em; }
+    .identity-card span { display: block; margin-top: 4px; font-size: 9px; font-weight: 700; letter-spacing: .19em; }
+    .hero-slogan { margin: -12px 0 24px; color: #ffda59; font-size: 12px; font-weight: 800; letter-spacing: .11em; }
+    .hero-tagline { margin: -12px 0 24px; color: #d5e2f2; font-size: 15px; }
+    .featured-project { padding: 26px 0; background: #edf5fd; border-bottom: 1px solid #dce6f1; }
+    .project-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px 24px; padding: 22px 26px; border: 1px solid #f0df9e; border-radius: 16px; background: #fff9e2; }
+    .project-kicker { color: #9a760a; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    .project-card h2 { margin: 4px 0; color: #0b1f49; font: 700 22px/1.2 var(--body); }
+    .project-card p { margin: 0; color: #53647b; font-size: 13px; }
+    .project-status { display: inline-flex; align-items: center; gap: 7px; color: #15834b; font-size: 13px; font-weight: 800; white-space: nowrap; }
+    .project-status::before { width: 9px; height: 9px; border-radius: 50%; background: #19a35b; content: ""; }
+    .profile-copy .win-line { color: #0b1f49; font-weight: 800; }
+    .how-we-work { margin-top: 30px; padding-top: 23px; border-top: 1px solid #dce6f1; }
+    .how-we-work h3, .trusted-by h3 { margin: 0 0 12px; color: #0b1f49; font: 800 14px/1.2 var(--body); letter-spacing: .06em; text-transform: uppercase; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: work; }
+    .steps li { counter-increment: work; display: flex; align-items: center; gap: 9px; color: #30425d; font-size: 13px; font-weight: 600; }
+    .steps li::before { content: counter(work); display: grid; width: 26px; height: 26px; flex: 0 0 26px; place-items: center; border-radius: 50%; background: #e5f4fc; color: #0b1f49; font-weight: 800; }
+    .trusted-by { margin-top: 26px; padding-top: 20px; border-top: 1px solid #dce6f1; }
+    .audiences { display: flex; flex-wrap: wrap; gap: 8px; }
+    .audiences span { padding: 6px 11px; border-radius: 999px; background: #edf5fd; color: #30425d; font-size: 12px; }
+    @media (max-width: 560px) {
+      .identity-card { width: min(210px, 100%); }
+      .project-card { grid-template-columns: 1fr; padding: 18px; }
+      .project-card h2 { font-size: 19px; }
+      .project-status { white-space: normal; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+    }
   </style>
 </head>
 <body>
@@ -177,12 +249,27 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div>
+          <div class="identity-card" aria-label="MPHELE TRADING Procurement Company logo">
+            <svg class="identity-shield" viewBox="0 0 120 140" role="img" aria-label="MP shield with package and gear">
+              <path d="M60 5 108 19v43c0 33-20 57-48 70C32 119 12 95 12 62V19L60 5Z" fill="#8fd3f2" stroke="#0b1f49" stroke-width="8"/>
+              <text x="60" y="69" text-anchor="middle" fill="#0b1f49" font-family="Arial,sans-serif" font-size="41" font-weight="800">MP</text>
+              <path d="m34 85 17-8 17 8v22l-17 8-17-8V85Z" fill="#fff" stroke="#0b1f49" stroke-width="3"/>
+              <path d="m34 85 17 8 17-8M51 93v22m-11-20 8 4 5-7" fill="none" stroke="#0b1f49" stroke-width="2.5"/>
+              <circle cx="85" cy="99" r="13" fill="#fff" stroke="#0b1f49" stroke-width="4"/>
+              <circle cx="85" cy="99" r="5" fill="#8fd3f2" stroke="#0b1f49" stroke-width="3"/>
+              <path d="m85 81 2 5m10 3-4 3m7 9-5 1m-2 12-4-4m-10 7v-6m-10-3 5-3m-7-10 6-1" fill="none" stroke="#0b1f49" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <strong>MPHELE TRADING</strong>
+            <span>PROCUREMENT COMPANY</span>
+          </div>
           <span class="eyebrow">100% South African Owned · Reg. No: K2026841306</span>
-          <h1>MPHELE TRADING PROCUREMENT COMPANY</h1>
-          <p class="hero-copy">A dependable South African procurement partner—helping businesses source quality materials, fabrication, PPE, electrical, plumbing, and office supplies with care and consistency.</p>
+          <h1>BUILDING STRONG.<br>DELIVERING WITH PRIDE.</h1>
+          <p class="hero-slogan">BUILDING · CONSTRUCTION · PROCUREMENT</p>
+          <p class="hero-copy">A trusted South African procurement, building and construction partner. We supply, deliver and build—with clear communication, quality workmanship and pride in every project.</p>
+          <p class="hero-tagline">In everything we do, remember to win.</p>
           <div class="actions"><a class="button button-primary" href="#services">Explore our services</a><a class="button button-light" href="#quotation">Plan a quotation</a></div>
           <div class="stats">
-            <div><span class="stat-label">Service lines</span><span class="stat-value">8 areas</span></div>
+            <div><span class="stat-label">Service lines</span><span class="stat-value">Building + Supply</span></div>
             <div><span class="stat-label">Direct line</span><span class="stat-value">078 430 3343</span></div>
             <div><span class="stat-label">Based in</span><span class="stat-value">Nigel, Gauteng</span></div>
           </div>
@@ -200,13 +287,26 @@
       </div>
     </section>
 
+    <section class="featured-project" aria-labelledby="featured-project-title">
+      <div class="container">
+        <article class="project-card">
+          <div>
+            <span class="project-kicker">Featured project · Recently completed</span>
+            <h2 id="featured-project-title">Dunnottar Laerskool — Paving Project</h2>
+            <p>1,300 square metres of paving completed · Quality workmanship · Delivered successfully</p>
+          </div>
+          <span class="project-status">Successfully Completed</span>
+        </article>
+      </div>
+    </section>
+
     <section class="section section-cream" id="overview">
       <div class="container">
         <header class="section-heading"><span class="kicker">Who we are</span><h2>Grounded in integrity, built for reliable supply</h2><p>A 100% South African owned company focused on practical, cost-effective procurement and consistent customer care.</p></header>
         <div class="profile">
           <div class="profile-copy">
-            <p><strong>MPHELE TRADING PROCUREMENT COMPANY</strong> is a 100% South African owned company specialising in reliable procurement and supply solutions across various industries.</p>
-            <p>We are dedicated to delivering quality products and services that meet our clients' needs with integrity, efficiency, and professionalism. Our commitment is to provide cost-effective solutions while maintaining high standards of service and customer satisfaction.</p>
+            <p><strong>MPHELE TRADING PROCUREMENT COMPANY</strong> is a 100% South African owned procurement, building and construction company serving homes, schools, businesses and projects.</p>
+            <p>From materials and equipment to completed projects, we supply, deliver and build with pride. We value quality workmanship, clear communication and on-time delivery—and believe that in everything we do, we remember to win.</p>
             <span class="registration">Reg. No: K2026841306 · Nigel, Gauteng</span>
           </div>
           <div class="value-cards">
@@ -220,21 +320,42 @@
           <article class="reason"><h3>Fair pricing</h3><p>Cost-effective solutions shaped around your budget.</p></article>
           <article class="reason"><h3>Personal service</h3><p>Responsive, professional support from our team.</p></article>
         </div>
+        <div class="how-we-work">
+          <h3>How we work</h3>
+          <ol class="steps"><li>Enquiry &amp; quote</li><li>Sourcing or material supply</li><li>Delivery or construction</li><li>Quality check &amp; handover</li></ol>
+        </div>
+        <div class="trusted-by">
+          <h3>Serving</h3>
+          <div class="audiences"><span>Homeowners</span><span>Businesses</span><span>Schools</span><span>Government projects</span></div>
+        </div>
       </div>
     </section>
 
     <section class="section section-dark" id="services">
       <div class="container">
-        <header class="section-heading"><span class="kicker">What we supply</span><h2>Our services</h2><p>Select service categories to add them to your enquiry and quotation planner.</p></header>
-        <div class="services" id="services-grid">
-          <button class="service" type="button" data-name="General Procurement" aria-pressed="true"><span><small>01 · Supply</small><strong>General Procurement</strong><p>Commercial and industrial goods sourced from trusted suppliers.</p></span><span class="service-state">Selected</span></button>
-          <button class="service" type="button" data-name="Construction Material Supply" aria-pressed="false"><span><small>02 · Civil</small><strong>Construction Material Supply</strong><p>Civil, structural, and building materials supplied to site specifications.</p></span><span class="service-state">Click to select</span></button>
-          <button class="service" type="button" data-name="Cleaning Supplies" aria-pressed="false"><span><small>03 · Facility</small><strong>Cleaning Supplies</strong><p>Industrial, janitorial, and facility hygiene consumables.</p></span><span class="service-state">Click to select</span></button>
-          <button class="service" type="button" data-name="Office Stationery" aria-pressed="false"><span><small>04 · Office</small><strong>Office Stationery</strong><p>Corporate stationery, paper, filing, and everyday consumables.</p></span><span class="service-state">Click to select</span></button>
-          <button class="service" type="button" data-name="Electrical &amp; Plumbing" aria-pressed="false"><span><small>05 · Technical</small><strong>Electrical &amp; Plumbing</strong><p>Electrical components, piping, valves, and maintenance hardware.</p></span><span class="service-state">Click to select</span></button>
-          <button class="service" type="button" data-name="CNC &amp; Steel Fabrication" aria-pressed="true"><span><small>06 · Fabrication</small><strong>CNC &amp; Steel Fabrication</strong><p>CNC cutting, laser cutting, welding, and custom metal work.</p></span><span class="service-state">Selected</span></button>
-          <button class="service" type="button" data-name="Office Equipment &amp; Filing" aria-pressed="false"><span><small>07 · Equipment</small><strong>Office Equipment &amp; Filing</strong><p>Printers, cartridges, binders, archiving, and workplace equipment.</p></span><span class="service-state">Click to select</span></button>
-          <button class="service" type="button" data-name="Protective Clothing (PPE)" aria-pressed="false"><span><small>08 · Safety</small><strong>Protective Clothing (PPE)</strong><p>Workwear, safety boots, helmets, gloves, and compliance gear.</p></span><span class="service-state">Click to select</span></button>
+        <header class="section-heading"><span class="kicker">What we do</span><h2>Building, construction &amp; procurement</h2><p>Select services to add them to your enquiry and quotation planner.</p></header>
+        <div class="service-group">
+          <h3 class="service-group-title">Building &amp; Construction</h3>
+          <div class="services" id="services-grid">
+            <button class="service" type="button" data-name="Building Construction" aria-pressed="false"><span><small>01 · Projects</small><strong>Building Construction</strong><p>Building works for homes, schools, offices and commercial properties.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Renovations &amp; Extensions" aria-pressed="false"><span><small>02 · Improvements</small><strong>Renovations &amp; Extensions</strong><p>Upgrade, extend and modernise existing buildings.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Plastering &amp; Painting" aria-pressed="false"><span><small>03 · Finishes</small><strong>Plastering &amp; Painting</strong><p>Smooth interior and exterior finishes for your property.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Plumbing &amp; Electrical" aria-pressed="false"><span><small>04 · Installations</small><strong>Plumbing &amp; Electrical</strong><p>Practical plumbing and electrical installations and maintenance.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Tiling &amp; Paving" aria-pressed="false"><span><small>05 · Surfaces</small><strong>Tiling &amp; Paving</strong><p>Floor, wall, driveway and walkway surface work.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Boundary Walls &amp; Fencing" aria-pressed="false"><span><small>06 · Security</small><strong>Boundary Walls &amp; Fencing</strong><p>Strong, secure property boundaries and fencing.</p></span><span class="service-state">Click to select</span></button>
+          </div>
+        </div>
+        <div class="service-group">
+          <h3 class="service-group-title">Procurement &amp; Supply</h3>
+          <div class="services">
+            <button class="service" type="button" data-name="General Procurement" aria-pressed="true"><span><small>07 · Sourcing</small><strong>General Procurement</strong><p>Sourcing and supply for businesses, schools and projects.</p></span><span class="service-state">Selected</span></button>
+            <button class="service" type="button" data-name="Construction Material Supply" aria-pressed="false"><span><small>08 · Materials</small><strong>Construction Material Supply</strong><p>Bricks, cement, roofing, steel, sand and stone.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Building Materials &amp; Hardware" aria-pressed="false"><span><small>09 · Hardware</small><strong>Building Materials &amp; Hardware</strong><p>Tools, equipment and site materials delivered.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Office &amp; School Supplies" aria-pressed="false"><span><small>10 · Education</small><strong>Office &amp; School Supplies</strong><p>Furniture, equipment, stationery and consumables.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Cleaning &amp; Safety Supplies" aria-pressed="false"><span><small>11 · Safety</small><strong>Cleaning &amp; Safety Supplies</strong><p>Cleaning materials, PPE and safety equipment.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="Delivery &amp; Logistics" aria-pressed="false"><span><small>12 · Delivery</small><strong>Delivery &amp; Logistics</strong><p>Reliable delivery and logistics anywhere in South Africa.</p></span><span class="service-state">Click to select</span></button>
+            <button class="service" type="button" data-name="CNC &amp; Steel Fabrication" aria-pressed="true"><span><small>13 · Fabrication</small><strong>CNC &amp; Steel Fabrication</strong><p>CNC cutting, welding, and custom steel fabrication.</p></span><span class="service-state">Selected</span></button>
+          </div>
         </div>
         <p id="selection-count" aria-live="polite" style="color:#c2cbc3;font-size:12px;margin:16px 0 0"></p>
       </div>
@@ -255,7 +376,7 @@
             <div class="total" id="quote-total">R 1,450</div>
             <p>Final pricing depends on supplier availability, specifications, delivery location, and VAT.</p>
             <div class="summary-label">Active lines: <span id="active-lines">1</span></div>
-            <div class="actions" style="margin:15px 0 0"><button class="button button-primary" type="button" id="copy-summary">Copy summary</button><a class="button" style="background:#5b7c6a;color:white" href="#contact">Continue to enquiry</a></div>
+            <div class="actions" style="margin:15px 0 0"><button class="button button-primary" type="button" id="copy-summary">Copy summary</button><a class="button" style="background:#168fc1;color:white" href="#contact">Continue to enquiry</a></div>
             <div class="notice"><strong>Pricing notice:</strong> These are illustrative baseline estimates only. Actual pricing is confirmed in a formal written quotation.</div>
           </aside>
         </div>
@@ -267,7 +388,7 @@
         <header class="section-heading"><span class="kicker">Let’s talk</span><h2>Contact &amp; enquiry</h2><p>Prepare your enquiry and open a structured email draft to Kenneth.marota@gmail.com.</p></header>
         <div class="contact-grid">
           <div>
-            <p class="contact-intro">Serving businesses and projects across South Africa from our base in Nigel, Gauteng.</p>
+            <p class="contact-intro">Serving homeowners, businesses, schools and government projects across South Africa from our base in Nigel, Gauteng.</p>
             <ul class="contact-details">
               <li><span>Registration number</span><strong>K2026841306</strong></li>
               <li><span>Direct cell</span><strong><a href="tel:+27784303343">078 430 3343</a></strong></li>
@@ -290,20 +411,25 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>MPHELE TRADING PROCUREMENT COMPANY · Reg. No: K2026841306</span><span>Nigel, Gauteng · 078 430 3343 · Kenneth.marota@gmail.com</span></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>MPHELE TRADING PROCUREMENT COMPANY · TRUSTED · RELIABLE · PROFESSIONAL</span><span>Reg. No: K2026841306 · Nigel, Gauteng · 078 430 3343 · Kenneth.marota@gmail.com</span></div></footer>
 
   <script>
     (() => {
       "use strict";
       const catalog = [
+        { name: "Building Construction", unit: 12500 },
+        { name: "Renovations & Extensions", unit: 10000 },
+        { name: "Plastering & Painting", unit: 4500 },
+        { name: "Plumbing & Electrical", unit: 5200 },
+        { name: "Tiling & Paving", unit: 7800 },
+        { name: "Boundary Walls & Fencing", unit: 9200 },
         { name: "General Procurement", unit: 1450 },
         { name: "Construction Material Supply", unit: 3200 },
-        { name: "Cleaning Supplies", unit: 680 },
-        { name: "Office Stationery", unit: 520 },
-        { name: "Electrical & Plumbing", unit: 2450 },
+        { name: "Building Materials & Hardware", unit: 2200 },
+        { name: "Office & School Supplies", unit: 890 },
+        { name: "Cleaning & Safety Supplies", unit: 1250 },
+        { name: "Delivery & Logistics", unit: 1800 },
         { name: "CNC & Steel Fabrication", unit: 5800 },
-        { name: "Office Equipment & Filing", unit: 890 },
-        { name: "Protective Clothing (PPE)", unit: 1750 }
       ];
       const selected = new Map([
         ["General Procurement", 1],
